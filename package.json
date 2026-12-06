@@ -5,7 +5,7 @@
     },
     "scripts": {
         "rm": "rm -rf ./data",
-        "start": "./utils/mkdir_data_cp_example.sh && ts-node index.ts && ./utils/rm_old_if_equal_new.sh",
+        "start": "./utils/mkdir_data_cp_example.sh && node --loader ts-node/esm index.ts && ./utils/rm_old_if_equal_new.sh",
         "watch": "nodemon --exec npm start"
     },
     "nodemonConfig": {
